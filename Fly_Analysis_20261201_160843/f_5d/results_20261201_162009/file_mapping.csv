@@ -1,0 +1,4 @@
+genotype,sex,day,date,vial,repeat,filename,name_parse_note
+Tx2k,f,5,20260720,default,1,20260720 Tx2k f 5d-1_Tracks.xml,
+Tx2k,f,5,20260720,default,2,20260720 Tx2k f 5d-2_Tracks.xml,
+Tx2k,f,5,20260720,default,3,20260720 Tx2k f 5d-3_Tracks.xml,

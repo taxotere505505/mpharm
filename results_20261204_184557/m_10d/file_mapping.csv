@@ -1,0 +1,19 @@
+genotype,sex,day,date,vial,repeat,filename
+Tx8k,m,10,20260713,default,1,20260713 Tx8k m 10d-1_Tracks.xml
+Tx8k,m,10,20260713,default,2,20260713 Tx8k m 10d-2_Tracks.xml
+Tx8k,m,10,20260713,default,3,20260713 Tx8k m 10d-3_Tracks.xml
+Tx2k,m,10,20260716,default,1,20260716 Tx2k m 10d-1_Tracks.xml
+Tx2k,m,10,20260716,default,2,20260716 Tx2k m 10d-2_Tracks.xml
+Tx2k,m,10,20260716,default,3,20260716 Tx2k m 10d-3_Tracks.xml
+Tx2k,m,10,20260722,default,1,20260722 Tx2k m 10d-1_Tracks.xml
+Tx2k,m,10,20260722,default,2,20260722 Tx2k m 10d-2 (error)_Tracks.xml
+Tx2k,m,10,20260722,default,3,20260722 Tx2k m 10d-3_Tracks.xml
+Tx8k,m,10,20260722,default,1,20260722 Tx8k m 10d-1_Tracks.xml
+Tx8k,m,10,20260722,default,2,20260722 Tx8k m 10d-2_Tracks.xml
+Tx8k,m,10,20260722,default,3,20260722 Tx8k m 10d-3_Tracks.xml
+Tx8k,m,10,20260723,default,1,20260723 Tx8k m 10d-1_Tracks.xml
+Tx8k,m,10,20260723,default,2,20260723 Tx8k m 10d-2_Tracks.xml
+Tx8k,m,10,20260723,default,3,20260723 Tx8k m 10d-3_Tracks.xml
+Tx2k,m,10,20260725,default,1,20260725 Tx2k m 10d-1_Tracks.xml
+Tx2k,m,10,20260725,default,2,20260725 Tx2k m 10d-2_Tracks.xml
+Tx2k,m,10,20260725,default,3,20260725 Tx2k m 10d-3_Tracks.xml

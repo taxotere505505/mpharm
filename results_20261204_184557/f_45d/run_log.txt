@@ -1,0 +1,3 @@
+Cumulative group x angle interaction | sex=f, day=45: F=0.358246, GG p=0.605121 (ns); raw p=0.999569
+Done: 18 videos -> 6 independent vial observations. Output: C:\Users\USER\AppData\Local\Temp\f_45d__9l_8x8a\results_f_45d
+Check video_metrics.csv for gaps and coverage. XML cannot identify untracked flies or time.

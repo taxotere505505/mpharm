@@ -1,0 +1,2 @@
+sex,day,group_A,group_B,n_A,n_B,mean_A_deg,mean_B_deg,sd_A_deg,sd_B_deg,difference_deg,ci95_unadjusted_low_deg,ci95_unadjusted_high_deg,t_welch,df_welch,p_welch_raw,status,multiplicity_correction
+f,5,Tx2k,Tx8k,3,3,21.970587612324945,19.15100549938336,2.6158002439603405,1.7858992845292403,2.8195821129415855,-2.5344021585895327,8.173566384472704,1.5418954273586374,3.531708423198781,0.20716557132961894,ok,none; uncorrected exploratory comparisons

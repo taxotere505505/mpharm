@@ -1,0 +1,7 @@
+genotype,sex,day,date,vial,colour,label
+Tx2k,f,5,20260707,default,#E78AC3,Tx2k | 20260707 | vial default (n videos=3)
+Tx2k,f,5,20260717,default,#D62728,Tx2k | 20260717 | vial default (n videos=3)
+Tx2k,f,5,20260720,default,#7B3294,Tx2k | 20260720 | vial default (n videos=3)
+Tx8k,f,5,20260717,default,#2166AC,Tx8k | 20260717 | vial default (n videos=3)
+Tx8k,f,5,20260718,1,#238B45,Tx8k | 20260718 | vial 1 (n videos=3)
+Tx8k,f,5,20260718,2,#00BFC4,Tx8k | 20260718 | vial 2 (n videos=3)

@@ -1,0 +1,40 @@
+{
+  "input": "C:\\Users\\USER\\AppData\\Local\\Temp\\m_35d_7mv2lhx2",
+  "output": "C:\\Users\\USER\\AppData\\Local\\Temp\\m_35d_7mv2lhx2\\results_m_35d",
+  "manifest": null,
+  "require_design": true,
+  "fps": 6.0,
+  "override_unit_labels": true,
+  "area_px2": 270673.0,
+  "diameter_mm": 90.0,
+  "inactive_mm_s": 1.0,
+  "mm_per_pixel": 0.15330805784234686,
+  "aggregation": "equal weight videos within vial; equal weight vials within cell",
+  "statistics": "Welch ANOVA; Games-Howell within day; speed/inactivity pairs Bonferroni across ages; mean absolute angle: uncorrected two-sided Welch t-test; speed/inactivity Welch omnibus Holm across ages per endpoint",
+  "angle_policy": "three consecutive frames, both displacements > inactivity threshold/fps; no interpolation",
+  "speed_units": "mm/s in CSV; cm/s in figures",
+  "inactive_denominator": "valid tracked consecutive-frame observation time only",
+  "status": "provisional inactivity threshold; not original archived statistics",
+  "mean_abs_turn_analysis": {
+    "endpoint": "mean_abs_turn_deg",
+    "units": "degrees",
+    "calculation": "mean of ALL raw valid absolute turn angles per video, then equal-weight average of valid videos within each vial; no bin-centre approximation",
+    "test": "uncorrected two-sided independent Welch t-test for each pair",
+    "correction": "none for mean absolute angle",
+    "result_file": "mean_abs_turn_tests.csv",
+    "primary_p_column": "p_welch_raw",
+    "confidence_interval": "unadjusted 95% Welch interval for mean difference; not simultaneous",
+    "missing_policy": "videos without valid angles have NaN, not zero; report n_mean_abs_turn_videos; no test when insufficient vials or zero group variance",
+    "interpretation": "exploratory difference in mean angle, not a test of full distribution or evidence of tremor"
+  },
+  "cumulative_anova": {
+    "between": "genotype/treatment group",
+    "within": "angle boundary",
+    "subject": "independent vial",
+    "angles": "35 interior boundaries: 5..175 degrees; exclude fixed 0 and 180 endpoints",
+    "method": "balanced split-plot mixed ANOVA, Greenhouse-Geisser epsilon from pooled within-group contrast covariance",
+    "primary_interaction": "cumulative_two_way_anova.csv: effect=group_x_angle, p_GG",
+    "note": "GG is a repeated-measures sphericity adjustment, not Holm; exploratory with n=3/group; common covariance assumed; no multiplicity correction across runs/days",
+    "plot_files": "*_turn_angle_frequency and *_turn_angle_cumulative; no legends; identities in vial_colour_mapping.csv"
+  }
+}
